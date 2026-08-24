@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+*.db
+*.db-journal
+.DS_Store
+coverage/
+*.pdf
+CAPSTONE_REPORT.md
+ROADMAP.md
+DESIGN.md
+screenshots/
